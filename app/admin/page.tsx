@@ -1,0 +1,3 @@
+import type {Metadata} from 'next';import AdminDashboard from '../../components/AdminDashboard';
+export const metadata:Metadata={title:'Private enquiry dashboard',robots:{index:false,follow:false}};
+export default function Page(){return <section className="section"><p className="eyebrow">STRATAFORGE / PRIVATE OPERATIONS</p><h1 className="pageTitle">Enquiry management.</h1><AdminDashboard/></section>}
