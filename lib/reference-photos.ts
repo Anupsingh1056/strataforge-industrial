@@ -22,7 +22,7 @@ export const photos = [
   {
     "sector": "liquid-cooling",
     "title": "CPU liquid cooling example.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/CPU_liquid_cooling_example.jpg/1280px-CPU_liquid_cooling_example.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/2/2f/CPU_liquid_cooling_example.jpg",
     "author": "Votpuske",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -42,7 +42,7 @@ export const photos = [
   {
     "sector": "energy",
     "title": "The electrical cabinets.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/The_electrical_cabinets.jpg/960px-The_electrical_cabinets.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/f/fb/The_electrical_cabinets.jpg",
     "author": "Vi Ko",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
@@ -62,11 +62,61 @@ export const photos = [
   {
     "sector": "quality",
     "title": "Example of a Cylindrical Coordinate Measuring Machine.jpg",
-    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Example_of_a_Cylindrical_Coordinate_Measuring_Machine.jpg/960px-Example_of_a_Cylindrical_Coordinate_Measuring_Machine.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Example_of_a_Cylindrical_Coordinate_Measuring_Machine.jpg",
     "author": "Turbonut",
     "license": "CC BY-SA 4.0",
     "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
     "alt": "Third-party dimensional inspection machine",
     "source": "https://commons.wikimedia.org/wiki/File:Example_of_a_Cylindrical_Coordinate_Measuring_Machine.jpg"
+  },
+  {
+    "sector": "machining",
+    "title": "CNC milling machine.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/b/bd/CNC_milling_machine.jpg",
+    "author": "Impressionmanufacturer",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "CNC milling process in a reference workshop",
+    "source": "https://commons.wikimedia.org/wiki/File:CNC_milling_machine.jpg"
+  },
+  {
+    "sector": "laser",
+    "title": "Laserschmelzschneiden von Edelstahlblech.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/8/80/Laserschmelzschneiden_von_Edelstahlblech.jpg",
+    "author": "EGU-Metall",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Laser cutting stainless steel sheet",
+    "source": "https://commons.wikimedia.org/wiki/File:Laserschmelzschneiden_von_Edelstahlblech.jpg"
+  },
+  {
+    "sector": "empty-rack",
+    "title": "Empty and near-empty server racks - IMG 3630.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Empty_and_near-empty_server_racks_-_IMG_3630.jpg",
+    "author": "Jemimus",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "alt": "Empty server cabinet frames",
+    "source": "https://commons.wikimedia.org/wiki/File:Empty_and_near-empty_server_racks_-_IMG_3630.jpg"
+  },
+  {
+    "sector": "cable-tray",
+    "title": "Cable tray with cables.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Cable_tray_with_cables.jpg/960px-Cable_tray_with_cables.jpg",
+    "author": "Santeri Viinamäki",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Installed cable tray and cable routing",
+    "source": "https://commons.wikimedia.org/wiki/File:Cable_tray_with_cables.jpg"
+  },
+  {
+    "sector": "forming",
+    "title": "Press Brakes.jpg",
+    "src": "https://upload.wikimedia.org/wikipedia/commons/9/97/Press_Brakes.jpg",
+    "author": "OneWayDesignStudios",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "alt": "Sheet metal press brake equipment",
+    "source": "https://commons.wikimedia.org/wiki/File:Press_Brakes.jpg"
   }
 ];
