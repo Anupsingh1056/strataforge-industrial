@@ -7,3 +7,5 @@ The enquiry record is written before email is attempted. An email provider failu
 4. Keep ENABLE_CUSTOMER_EMAILS=false until the sender domain is verified and production abuse controls are reviewed. Set true to enable customer and supplier acknowledgements.
 5. Redeploy Vercel. Open /admin on the actual deployment, sign in, submit a test RFQ, verify a reference in Supabase, check admin inbox and review notification status. Test that unauthenticated admin requests receive 401. Review login, email, privacy and security before launch.
 No provider credentials are committed; no email has been sent by this commit.
+## Troubleshooting
+If enquiries save but admin_email_status remains not_attempted, check that the deployed environment contains RESEND_API_KEY, EMAIL_FROM and ADMIN_EMAIL, then redeploy. New code records config_missing if those settings are absent, or claim_failed for a database notification-claim error. Vercel runtime logs show the missing variable names or error code (never their values). An accepted status is not proof of inbox delivery. Review provider logs. Existing saved enquiries are not automatically re-sent.
